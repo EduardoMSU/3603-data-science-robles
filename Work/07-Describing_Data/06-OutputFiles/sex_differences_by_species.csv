@@ -1,0 +1,4 @@
+species,n_female,n_male,body_mass_g_diff,flipper_length_mm_diff,bill_depth_mm_diff
+Adelie,73,73,674.66,4.62,1.45
+Chinstrap,34,34,411.76,8.18,1.66
+Gentoo,58,61,805.09,8.83,1.48
