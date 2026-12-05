@@ -1,0 +1,22 @@
+[
+  {
+    "Player":"Jordan",
+    "Points":24,
+    "Rebounds":7
+  },
+  {
+    "Player":"Smith",
+    "Points":18,
+    "Rebounds":10
+  },
+  {
+    "Player":"Lopez",
+    "Points":12,
+    "Rebounds":4
+  },
+  {
+    "Player":"Davis",
+    "Points":9,
+    "Rebounds":6
+  }
+]
